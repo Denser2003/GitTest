@@ -1,2 +1,3 @@
 # GitTest
-Laboratory work 7
+Лабораторная работа №7.
+Изучение взаимодействия Git и GitHub.
